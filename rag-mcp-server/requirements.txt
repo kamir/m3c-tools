@@ -48,6 +48,6 @@ sentence-transformers==5.7.0
 # and it must not be merged on the bump alone.
 mcp==1.30.0
 
-PyYAML==6.0.3
-numpy==2.5.4
+PyYAML==6.0.4
+numpy==2.5.5
 networkx==3.7
