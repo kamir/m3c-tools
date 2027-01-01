@@ -8,14 +8,14 @@ require (
 	github.com/gen2brain/beeep v0.12.0
 	github.com/google/uuid v1.6.0
 	github.com/gordonklaus/portaudio v0.0.0-20260203164431-765aa7dfa631
-	github.com/mattn/go-sqlite3 v1.14.53
+	github.com/mattn/go-sqlite3 v1.14.55
 	github.com/opencontainers/image-spec v1.1.1
-	github.com/pjbgf/sha1cd v0.7.0
-	github.com/zalando/go-keyring v0.2.8
-	golang.org/x/sys v0.50.0
+	github.com/pjbgf/sha1cd v0.8.0
+	github.com/zalando/go-keyring v0.2.9
+	golang.org/x/sys v0.51.0
 	gopkg.in/yaml.v3 v3.0.1
-	modernc.org/sqlite v1.62.0
-	oras.land/oras-go/v2 v2.7.0
+	modernc.org/sqlite v1.64.0
+	oras.land/oras-go/v2 v2.7.1
 )
 
 require (
@@ -34,7 +34,7 @@ require (
 	github.com/sergeymakinen/go-bmp v1.0.0 // indirect
 	github.com/sergeymakinen/go-ico v1.0.0-beta.0 // indirect
 	github.com/tadvi/systray v0.0.0-20190226123456-11a2b8fa57af // indirect
-	golang.org/x/sync v0.24.0 // indirect
+	golang.org/x/sync v0.25.0 // indirect
 	modernc.org/libc v1.80.1 // indirect
 	modernc.org/mathutil v1.7.1 // indirect
 	modernc.org/memory v1.12.1 // indirect
